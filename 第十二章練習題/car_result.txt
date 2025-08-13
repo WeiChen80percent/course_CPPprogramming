@@ -1,0 +1,5 @@
+carbrand  value1    value2    value3    result    
+Toyata    109       120       110       113       
+Honda     98        103       106       102.333   
+Ford      110       121       123       118       
+Nissan    95        98        99        97.3333   

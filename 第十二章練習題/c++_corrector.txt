@@ -1,0 +1,12 @@
+#include <iostream>
+#include <fstream>
+#include <cstring>
+using namespace std;
+
+int main(){
+	int a,b;
+	cin<<a;
+	cout>>a;
+	cin << b;
+	cout >> b;
+}
